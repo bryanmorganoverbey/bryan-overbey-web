@@ -36,7 +36,9 @@ export default function Home() {
       </section>
 
       <footer className={styles.footer}>
-        &copy; {new Date().getFullYear()} Bryan Overbey
+        &copy; {new Date().getFullYear()} Bryan Overbey ·{" "}
+        <Link href="/privacy-policy">Privacy Policy</Link> ·{" "}
+        <Link href="/terms-of-service">Terms of Service</Link>
       </footer>
     </main>
   );

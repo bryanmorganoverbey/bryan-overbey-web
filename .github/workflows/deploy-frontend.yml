@@ -48,7 +48,16 @@ jobs:
 
       - name: Deploy to S3
         working-directory: frontend
-        run: aws s3 sync out/ s3://bryanoverbey-com-website --delete
+        run: |
+          aws s3 sync out/ s3://bryanoverbey-com-website --delete
+          # The static export writes privacy-policy.html, but links ask for /privacy-policy, and the S3
+          # origin has no such key (CloudFront would answer with the home page). Store each page under
+          # its extensionless path too, as HTML. Not Google's verification file: it must keep its name.
+          for f in out/*.html; do
+            name=$(basename "$f" .html)
+            case "$name" in index|404|google*) continue ;; esac
+            aws s3 cp "$f" "s3://bryanoverbey-com-website/$name" --content-type "text/html"
+          done
 
       - name: Invalidate CloudFront cache
         run: |
