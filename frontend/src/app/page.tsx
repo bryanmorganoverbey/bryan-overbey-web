@@ -18,6 +18,13 @@ export default function Home() {
             </div>
           </Link>
 
+          <Link href="/ml-video-pipeline" className={styles.cardLink}>
+            <div className={styles.card}>
+              <h3>ml-video-pipeline</h3>
+              <p>Makes short animated explainer videos and publishes them to my own YouTube channel.</p>
+            </div>
+          </Link>
+
           <div className={styles.card}>
             <h3>Projects</h3>
             <p>A collection of things I&apos;ve built and contributed to.</p>

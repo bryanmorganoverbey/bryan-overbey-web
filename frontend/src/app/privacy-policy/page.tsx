@@ -24,24 +24,27 @@ export default function PrivacyPolicy() {
 
       <h2>ml-video-pipeline and Google user data</h2>
       <p>
-        ml-video-pipeline uses YouTube API Services. It signs in with Google only to upload videos
-        to the owner&apos;s own YouTube channel and to read that channel&apos;s video statistics. It is
-        not offered to other people, and it does not access anyone else&apos;s Google account.
+        <Link href="/ml-video-pipeline">ml-video-pipeline</Link> uses YouTube API Services. It signs
+        in with Google only to upload the videos it makes to the owner&apos;s own YouTube channel. It
+        is not offered to other people, and it does not access anyone else&apos;s Google account.
       </p>
       <ul>
         <li>
-          <strong>What it accesses:</strong> the OAuth tokens Google issues when the channel owner
-          signs in, the scopes the owner grants (uploading videos, and reading the channel&apos;s
-          own videos and analytics), and the IDs and statistics of videos it has posted.
+          <strong>What it accesses:</strong> one permission, the <code>youtube.upload</code> scope
+          (&ldquo;Manage your YouTube videos&rdquo;), and the OAuth tokens Google issues when the
+          channel owner grants it. With it, the app uploads videos and receives the ID and address
+          of each video it uploaded. It does not read the channel&apos;s other videos, comments,
+          subscribers, analytics or any other account data.
         </li>
         <li>
-          <strong>How it uses them:</strong> to upload the videos the tool makes, and to measure how
-          those videos perform so later videos can improve. Nothing else.
+          <strong>How it uses them:</strong> to upload the videos the tool makes, with their title
+          and description, and to keep a record of what it posted so it never posts the same video
+          twice. Nothing else.
         </li>
         <li>
           <strong>Storage:</strong> tokens are kept encrypted in AWS Secrets Manager in the
-          owner&apos;s AWS account. Video records and statistics are kept in a private storage bucket
-          in the same account.
+          owner&apos;s AWS account. The record of each upload (video ID, address and time) is kept in
+          a private storage bucket in the same account.
         </li>
         <li>
           <strong>Sharing:</strong> Google user data is not sold, shared with, or disclosed to any
