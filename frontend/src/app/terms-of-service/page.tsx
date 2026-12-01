@@ -14,12 +14,12 @@ export default function TermsOfService() {
         ← Bryan Overbey
       </Link>
       <h1>Terms of Service</h1>
-      <p className={styles.updated}>Last updated: 30 November 2026</p>
+      <p className={styles.updated}>Last updated: 1 December 2026</p>
 
       <p>
         These terms cover this website, bryanoverbey.com, and ml-video-pipeline, a personal tool run
-        by Bryan Overbey that publishes short explainer videos to its owner&apos;s own YouTube channel
-        and Instagram account.
+        by Bryan Overbey that publishes short explainer videos to its owner&apos;s own YouTube channel,
+        Instagram account and TikTok account.
       </p>
 
       <h2>ml-video-pipeline</h2>
@@ -28,8 +28,11 @@ export default function TermsOfService() {
         else. It uses YouTube API Services. Using YouTube through it means agreeing to the{" "}
         <a href="https://www.youtube.com/t/terms">YouTube Terms of Service</a>, and Google&apos;s
         handling of data is covered by the{" "}
-        <a href="https://policies.google.com/privacy">Google Privacy Policy</a>. How the app handles
-        data is described in its <Link href="/privacy-policy">Privacy Policy</Link>.
+        <a href="https://policies.google.com/privacy">Google Privacy Policy</a>. It also uses
+        TikTok&apos;s Login Kit and Content Posting API; using TikTok through it means agreeing to
+        TikTok&apos;s{" "}
+        <a href="https://www.tiktok.com/legal/terms-of-service">Terms of Service</a>. How the app
+        handles data is described in its <Link href="/privacy-policy">Privacy Policy</Link>.
       </p>
       <p>
         The videos it publishes are explainers made with automated tools, including AI-written

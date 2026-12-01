@@ -14,12 +14,12 @@ export default function PrivacyPolicy() {
         ← Bryan Overbey
       </Link>
       <h1>Privacy Policy</h1>
-      <p className={styles.updated}>Last updated: 30 November 2026</p>
+      <p className={styles.updated}>Last updated: 1 December 2026</p>
 
       <p>
         This policy covers this website, bryanoverbey.com, and ml-video-pipeline, a personal tool
-        that publishes short explainer videos to its owner&apos;s own YouTube channel and Instagram
-        account. Both are run by Bryan Overbey as an individual.
+        that publishes short explainer videos to its owner&apos;s own YouTube channel, Instagram
+        account and TikTok account. Both are run by Bryan Overbey as an individual.
       </p>
 
       <h2>ml-video-pipeline and Google user data</h2>
@@ -70,6 +70,36 @@ export default function PrivacyPolicy() {
         </a>
         , including its Limited Use requirements.
       </p>
+
+      <h2>ml-video-pipeline and TikTok user data</h2>
+      <p>
+        ml-video-pipeline uses TikTok&apos;s Login Kit and Content Posting API to post the videos it
+        makes to its owner&apos;s own TikTok account, and to read how those videos perform. It is not
+        offered to other people, and it does not access anyone else&apos;s TikTok account.
+      </p>
+      <ul>
+        <li>
+          <strong>What it accesses:</strong> the permissions <code>user.info.basic</code> (the
+          account&apos;s name and avatar, to confirm which account is connected),{" "}
+          <code>video.publish</code> (to post videos) and <code>video.list</code> (the account&apos;s
+          own videos and their view, like, comment and share counts), and the tokens TikTok issues
+          when the owner grants them.
+        </li>
+        <li>
+          <strong>How it uses them:</strong> to post the videos the tool makes, and to measure how
+          those videos perform so later videos can improve. Nothing else.
+        </li>
+        <li>
+          <strong>Storage:</strong> tokens are kept encrypted in AWS Secrets Manager in the
+          owner&apos;s AWS account; the counts are kept with each video&apos;s records in a private
+          storage bucket in the same account.
+        </li>
+        <li>
+          <strong>Sharing and deletion:</strong> TikTok user data is not sold, shared or used for
+          advertising. Access can be revoked at any time in the TikTok app (Settings and privacy,
+          Security, Manage app permissions); the tokens are then deleted.
+        </li>
+      </ul>
 
       <h2>This website</h2>
       <p>

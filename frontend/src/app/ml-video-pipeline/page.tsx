@@ -20,8 +20,8 @@ export default function MlVideoPipeline() {
       <p>
         ml-video-pipeline makes short vertical explainer videos, each teaching one idea from
         science, technology, money or mathematics, and publishes them to Bryan Overbey&apos;s own
-        YouTube channel as Shorts (and to his own Instagram account as Reels). It is not offered to
-        other people.
+        YouTube channel as Shorts, his Instagram account as Reels, and his TikTok account. It is not
+        offered to other people.
       </p>
 
       <h2>What it does</h2>
@@ -51,6 +51,18 @@ export default function MlVideoPipeline() {
         ml-video-pipeline uses YouTube API Services; using YouTube through it is subject to the{" "}
         <a href="https://www.youtube.com/t/terms">YouTube Terms of Service</a> and the{" "}
         <a href="https://policies.google.com/privacy">Google Privacy Policy</a>.
+      </p>
+
+      <h2>How it uses your TikTok account</h2>
+      <p>
+        The account owner connects the app once through TikTok&apos;s Login Kit. It asks for{" "}
+        <code>user.info.basic</code> (which account is connected), <code>video.publish</code> (to
+        post the videos it makes) and <code>video.list</code> (to read those videos&apos; view, like,
+        comment and share counts, so later videos can improve). It posts nothing else and reads
+        nothing else. Using TikTok through it is subject to TikTok&apos;s{" "}
+        <a href="https://www.tiktok.com/legal/terms-of-service">Terms of Service</a>; see the{" "}
+        <Link href="/privacy-policy">Privacy Policy</Link> for how the connection is stored and how to
+        revoke it.
       </p>
     </main>
   );
